@@ -1,14 +1,12 @@
 class Solution:
     def twoSum(self, nums: list[int], target: int) -> list[int]:
-        m = {}  # Dictionary: number -> index
+        mp ={}
 
         for i in range(len(nums)):
-            first = nums[i]
-            sec = target - first
+            remaining = target - nums[i]
 
-            # If the required complement already exists
-            if sec in m:
-                return [m[sec], i]
+            if remaining in mp:
+                return [mp[remaining], i]
+            mp[nums[i]] = i
 
-            # Store the current number and its index
-            m[first] = i
+        return []        
