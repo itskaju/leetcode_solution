@@ -1,30 +1,31 @@
-class Solution(object):
-    def trap(self, height):
+class Solution:
+    def getLeftMax(self, height, n):
+        leftMax = [0] * n
+        leftMax[0] = height[0]
 
-        left = 0
-        right = len(height) - 1
+        for i in range(1,n):
+            leftMax[i] = max(leftMax[i-1], height[i])
 
-        leftMax = 0 
-        rightMax = 0
+        return leftMax
+    def getRightMax(self, height, n):
+        rightMax = [0] * n
+        rightMax[n-1] = height[n-1]
 
-        water = 0
+        for i in range(n-2, -1, -1):
+            rightMax[i] = max(rightMax[i+1],height[i])
 
-        while left < right :
+        return rightMax  
+    def trap(self, height: list[int]) -> int:
+        n = len(height)
 
-            if height[left] < height[right]:
+        if n == 0 or n == 1 :
+            return 0
+        leftMax = self.getLeftMax(height, n)
+        rightMax = self. getRightMax(height, n)
 
-                leftMax = max(leftMax, height[left])
+        total = 0
 
-                water += leftMax - height[left]
+        for i in range(n):
+            total += min(leftMax[i] , rightMax[i]) - height[i]
 
-                left += 1
-
-            else:
-
-                rightMax = max(rightMax, height[right])
-
-                water += rightMax - height[right]   
-
-                right -= 1
-        return water     
-
+        return total                    
