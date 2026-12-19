@@ -1,18 +1,23 @@
 class Solution:
-    def nextPermutation(self, nums):
-        i = len(nums) - 2
-        
-        # Step 1: find pivot
-        while i >= 0 and nums[i] >= nums[i + 1]:
-            i -= 1
+    def nextPermutation(self, nums: list[int]) -> None:
+        n = len(nums)
 
-        # Step 2: swap with next greater
-        if i >= 0:
-            j = len(nums) - 1
-            while nums[j] <= nums[i]:
-                j -= 1
-            nums[i], nums[j] = nums[j], nums[i]
+        gola_index = -1
 
-        # Step 3: reverse right part
-        nums[i+1:] = reversed(nums[i+1:])           
+        for i in range(n-1, 0, -1):
+            if nums[i] > nums[i-1]:
+                gola_index = i - 1
+                break
+
+        if gola_index != -1:
+            swap_index = gola_index
+
+            for j in range(n-1, gola_index, -1):
+                if nums[j] > nums[gola_index]:
+                    swap_index = j
+                    break 
+            nums[gola_index], nums[swap_index] = nums[swap_index], nums[gola_index]
+        nums[gola_index +1:] = reversed(nums[gola_index + 1:])          
+
+
         
