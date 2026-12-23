@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/itskaju/leetcode_solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/itskaju/leetcode_solution/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/itskaju/leetcode_solution/tree/master/2213-longest-substring-of-one-repeating-character) |
+| [2262-total-appeal-of-a-string](https://github.com/itskaju/leetcode_solution/tree/master/2262-total-appeal-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/itskaju/leetcode_solution/tree/master/2409-count-days-spent-together) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/itskaju/leetcode_solution/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/itskaju/leetcode_solution/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1563-stone-game-v](https://github.com/itskaju/leetcode_solution/tree/master/1563-stone-game-v) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/itskaju/leetcode_solution/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/itskaju/leetcode_solution/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/itskaju/leetcode_solution/tree/master/2262-total-appeal-of-a-string) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/itskaju/leetcode_solution/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/itskaju/leetcode_solution/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/itskaju/leetcode_solution/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -261,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1386-cinema-seat-allocation](https://github.com/itskaju/leetcode_solution/tree/master/1386-cinema-seat-allocation) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/itskaju/leetcode_solution/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2094-finding-3-digit-even-numbers](https://github.com/itskaju/leetcode_solution/tree/master/2094-finding-3-digit-even-numbers) |
+| [2262-total-appeal-of-a-string](https://github.com/itskaju/leetcode_solution/tree/master/2262-total-appeal-of-a-string) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/itskaju/leetcode_solution/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/itskaju/leetcode_solution/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/itskaju/leetcode_solution/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
